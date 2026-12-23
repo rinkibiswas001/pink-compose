@@ -2,6 +2,7 @@ package com.pinkcompose.data.remote.dto.recipe_details
 
 data class RecipeDetailsRes(
     val id: Int,
+    val categoryId: Int,
     val title: String,
     val image: String,
     val duration: String,

@@ -1,5 +1,6 @@
 package com.pinkcompose.data.remote
 
+import com.pinkcompose.data.remote.dto.comp_res.CompleteRes
 import com.pinkcompose.data.remote.dto.login.LoginResponse
 import com.pinkcompose.data.remote.dto.recipe_category.RecipeCategoryRes
 import com.pinkcompose.data.remote.dto.recipe_details.RecipeDetailsRes
@@ -9,6 +10,8 @@ import retrofit2.http.GET
 
 interface ApiService {
 
+    @GET("main/db.json")
+    suspend fun getResponse(): Response<CompleteRes>
     @GET("users")
     suspend fun getUsers(): Response<List<LoginResponse>>
 

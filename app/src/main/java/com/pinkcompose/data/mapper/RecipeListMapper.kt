@@ -1,9 +1,9 @@
 package com.pinkcompose.data.mapper
 
-import com.pinkcompose.data.remote.dto.recipe_list.RecipeListRes
+import com.pinkcompose.data.remote.dto.recipe_details.RecipeDetailsRes
 import com.pinkcompose.domain.model.RecipeList
 
-fun RecipeListRes.toDomain(): RecipeList {
+fun RecipeDetailsRes.toRecipeList(): RecipeList {
     return RecipeList(
         id = id,
         categoryId = categoryId,

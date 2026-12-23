@@ -8,6 +8,7 @@ import com.pinkcompose.domain.model.RecipeSteps
 fun RecipeDetailsRes.toDomain(): RecipeDetails{
     return RecipeDetails(
         id = id,
+        categoryId = categoryId,
         title = title,
         image = image,
         duration = duration,

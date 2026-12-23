@@ -20,11 +20,11 @@ class AuthRepositoryImpl @Inject constructor(
 
         return try {
 
-            val response = apiService.getUsers()
+            val response = apiService.getResponse()
 
             if (response.isSuccessful) {
 
-                val users = response.body().orEmpty()
+                val users = response.body()?.users.orEmpty()
 
                 val user = users.find {
                     it.email == email &&

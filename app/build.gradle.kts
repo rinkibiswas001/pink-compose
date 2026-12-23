@@ -49,7 +49,6 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.material3)
     implementation(libs.androidx.navigation.runtime.ktx)
-    testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
@@ -57,11 +56,11 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 
-    // Navigation
-    implementation(libs.androidx.navigation.compose)
-
     //Constraint Layout
     implementation (libs.androidx.constraintlayout.compose)
+
+    // Navigation
+    implementation(libs.androidx.navigation.compose)
 
     // ViewModel + LiveData
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
@@ -85,5 +84,19 @@ dependencies {
 
     // DataStore
     implementation(libs.androidx.datastore.preferences)
+
+    // Testing
+    testImplementation(libs.junit)
+
+    //Coroutines Test → Test viewModelScope
+    testImplementation(libs.kotlinx.coroutines.test)
+
+    //Mockito → Mock LoginUseCase
+    testImplementation(libs.mockito.kotlin)
+
+    testImplementation(libs.mockito.core)
+
+    //Turbine → Flow testing
+    testImplementation(libs.turbine)
 
 }

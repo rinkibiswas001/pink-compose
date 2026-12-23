@@ -2,6 +2,7 @@ package com.pinkcompose.domain.model
 
 data class RecipeDetails(
     val id: Int,
+    val categoryId: Int,
     val title: String,
     val image: String,
     val duration: String,

@@ -50,7 +50,7 @@ object NetworkModule {
     @Provides
     @Singleton
     fun provideRetrofit(client: OkHttpClient): Retrofit = Retrofit.Builder()
-        .baseUrl("https://my-json-server.typicode.com/rinkibiswas001/pink-compose-api/") //https://6a29114af59cb8f65f1c651d.mockapi.io/
+        .baseUrl("https://raw.githubusercontent.com/rinkibiswas001/pink-compose-api/") //https://6a29114af59cb8f65f1c651d.mockapi.io/    //https://my-json-server.typicode.com/rinkibiswas001/pink-compose-api/
         .client(client)
         .addConverterFactory(GsonConverterFactory.create())
         .build()
